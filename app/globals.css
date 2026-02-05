@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Earthy, organic color palette for Kavigai Foods */
+    --background: 40 30% 97%; /* Warm off-white */
+    --foreground: 25 30% 12%; /* Deep brown */
+    --card: 40 25% 95%; /* Light cream */
+    --card-foreground: 25 30% 12%;
+    --popover: 40 25% 95%;
+    --popover-foreground: 25 30% 12%;
+    --primary: 25 65% 35%; /* Rich earthy brown */
+    --primary-foreground: 40 30% 97%;
+    --secondary: 35 40% 88%; /* Warm beige */
+    --secondary-foreground: 25 30% 12%;
+    --muted: 35 25% 92%;
+    --muted-foreground: 25 15% 45%;
+    --accent: 145 35% 35%; /* Natural green */
+    --accent-foreground: 40 30% 97%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 35 20% 85%;
+    --input: 35 20% 85%;
+    --ring: 25 65% 35%;
+    --chart-1: 25 65% 35%;
+    --chart-2: 145 35% 35%;
+    --chart-3: 35 50% 55%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
